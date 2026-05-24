@@ -1,0 +1,26 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Streamlit config & cache
+.streamlit/
+!st_theme.py
+
+# Model artifacts (pkl)
+# We can include trained models in small packages, but generally ignored for large repositories.
+# For local workspaces, we preserve them.
+# model/*.pkl
+
+# OS Files
+.DS_Store
+Thumbs.db
